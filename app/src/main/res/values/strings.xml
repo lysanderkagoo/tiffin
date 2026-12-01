@@ -22,4 +22,9 @@
     <string name="rating">Rating</string>
     <string name="_4_3">4.3</string>
     <string name="_50_off_up_to_100">50% OFF up to ₹100</string>
+    <string name="floating_action_button">floating action button</string>
+    <string name="profile">Profile</string>
+    <string name="orders">Orders</string>
+    <string name="search">Search</string>
+    <string name="delivery">Delivery</string>
 </resources>
