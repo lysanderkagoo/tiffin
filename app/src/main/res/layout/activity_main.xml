@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    tools:context=".HomeActivity">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.04"/>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.02"/>
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/pin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:src="@drawable/baseline_location_on_24"
+        app:layout_constraintStart_toStartOf="@id/guideline"
+        app:layout_constraintTop_toTopOf="@id/guideline2"/>
+
+    <TextView
+        android:id="@+id/home"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="@id/guideline2"
+        app:layout_constraintStart_toEndOf="@id/pin"
+        android:text="@string/home"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginTop="0dp"
+        android:layout_marginStart="5dp"/>
+
+    <ImageView
+        android:id="@+id/actionDown"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="dropdown"
+        android:src="@drawable/outline_keyboard_arrow_down_24"
+        app:layout_constraintTop_toTopOf="@id/guideline2"
+        app:layout_constraintStart_toEndOf="@id/home"
+        android:layout_marginTop="-2dp"
+        tools:ignore="HardcodedText" />
+
+    <TextView
+        android:id="@+id/address"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/home"
+        app:layout_constraintStart_toEndOf="@id/pin"
+        android:text="@string/_12_2nd_street_anna_nagar_chennai"
+        android:textColor="#5F5F5F"
+        android:textSize="12sp"
+        android:layout_marginStart="5dp"/>
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:src="@drawable/contactbadge"
+        app:layout_constraintTop_toBottomOf="@id/guideline2"
+        app:layout_constraintStart_toEndOf="@id/guideline"
+        android:layout_marginTop="4dp"
+        android:layout_marginStart="350dp"
+        android:scaleX="1.5"
+        android:scaleY="1.5"/>
+
+
+    <com.google.android.material.search.SearchBar
+        android:id="@+id/search_bar"
+        android:layout_width="380dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:backgroundTint="#EFDBD0"
+        android:hint="@string/search_dishes_or_restaurants"
+        app:navigationIconTint="@color/black"
+        app:hintTextColor="@color/black"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/guideline2"
+        app:menu="@menu/search_menu"
+        android:textAppearance="@style/CustomSearchBarText"/>
+
+    <LinearLayout
+        android:id="@+id/foodcategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:layout_marginTop="24dp"
+        android:orientation="vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/search_bar">
+
+        <include layout="@layout/item_category" />
+
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toBottomOf="@id/foodcategory"
+        android:scrollbars="none">
+
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="@id/guideline"
+            app:layout_constraintTop_toBottomOf="@id/foodcategory"
+            android:layout_marginTop="8dp"
+            app:singleLine="true"
+            app:singleSelection="false"
+            app:selectionRequired="false"
+            app:chipSpacingHorizontal="8dp">
+
+            <com.google.android.material.chip.Chip
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/filters"
+                android:textColor="@color/chiptext"
+                app:chipStrokeWidth="1dp"
+                app:chipStrokeColor="@color/outline"
+                app:chipBackgroundColor="@color/surface"
+                app:chipIcon="@drawable/baseline_tune_24"/>
+
+            <com.google.android.material.chip.Chip
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/rating_4_0"
+                android:textColor="@color/chiptext"
+                android:checkable="true"
+                android:focusable="true"
+                android:clickable="true"
+                app:chipStrokeWidth="1dp"
+                app:chipStrokeColor="@color/outline"
+                app:checkedIcon="@drawable/outline_check_24"
+                app:checkedIconVisible="true"
+                app:chipBackgroundColor="@color/chip"/>
+
+            <com.google.android.material.chip.Chip
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/pure_veg"
+                android:textColor="@color/chiptext"
+                android:checkable="true"
+                android:focusable="true"
+                android:clickable="true"
+                app:chipStrokeWidth="1dp"
+                app:checkedIcon="@drawable/outline_check_24"
+                app:checkedIconVisible="true"
+                app:chipStrokeColor="@color/outline"
+                app:chipBackgroundColor="@color/chip"/>
+
+            <com.google.android.material.chip.Chip
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/non_veg"
+                android:textColor="@color/chiptext"
+                android:checkable="true"
+                android:focusable="true"
+                android:clickable="true"
+                app:checkedIcon="@drawable/outline_check_24"
+                app:checkedIconVisible="true"
+                app:chipStrokeWidth="1dp"
+                app:chipStrokeColor="@color/outline"
+                app:chipBackgroundColor="@color/chip"/>
+
+            <com.google.android.material.chip.Chip
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/free_delivery"
+                android:textColor="@color/chiptext"
+                android:checkable="true"
+                android:focusable="true"
+                android:clickable="true"
+                app:checkedIcon="@drawable/outline_check_24"
+                app:checkedIconVisible="true"
+                app:chipStrokeWidth="1dp"
+                app:chipStrokeColor="@color/outline"
+                app:chipBackgroundColor="@color/chip"/>
+
+        </com.google.android.material.chip.ChipGroup>
+
+    </HorizontalScrollView>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        app:layout_constraintTop_toBottomOf="@id/foodcategory"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <include
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            layout="@layout/item_restaurant"/>
+
+
+
+
+
+
+
+    </ScrollView>
+    
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

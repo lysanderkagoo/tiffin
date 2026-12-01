@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="surface">#FFF8F5</color>
+    <color name="primary">#9A4600</color>
+    <color name="primarycontainer">#FFDBC8</color>
+    <color name="secondarycontainer">#F9DCCB</color>
+    <color name="outline">#AF917E</color>
+    <color name="chiptext">#311F11</color>
+</resources>

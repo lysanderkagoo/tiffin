@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">tiffin</string>
+    <string name="home">Home</string>
+    <string name="_12_2nd_street_anna_nagar_chennai">12, 2nd Street, Anna Nagar, Chennai</string>
+    <string name="search_dishes_or_restaurants">Search dishes or restaurants</string>
+    <string name="microphone">Microphone</string>
+    <string name="biryani">Biryani</string>
+    <string name="pizza">Pizza</string>
+    <string name="pizz">dosa\n</string>
+    <string name="dosa">Dosa</string>
+    <string name="burger">Burger</string>
+    <string name="desserts">Desserts</string>
+    <string name="filters">Filters</string>
+    <string name="rating_4_0">Rating 4.0 +</string>
+    <string name="pure_veg">Pure Veg</string>
+    <string name="non_veg">Non-Veg</string>
+    <string name="free_delivery">Free Delivery</string>
+    <string name="coffee">Coffee</string>
+    <string name="anjappar_biryani_house">Anjappar Biryani House</string>
+    <string name="biryani_south_indian_chettinad">Biryani · South Indian · Chettinad</string>
+    <string name="_25_30_min_2_1_km_350_for_two">25-30 min · 2.1 km · ₹350 for two</string>
+    <string name="rating">Rating</string>
+    <string name="_4_3">4.3</string>
+    <string name="_50_off_up_to_100">50% OFF up to ₹100</string>
+</resources>
