@@ -8,4 +8,8 @@
     <color name="secondarycontainer">#F9DCCB</color>
     <color name="outline">#AF917E</color>
     <color name="chiptext">#311F11</color>
+    <color name="veg_text">#2E7D32</color>
+    <color name="gold">#FFD700</color>
+    <color name="gray">#DCDEDEDE</color>
+    <color name="orange">#CC6100</color>
 </resources>

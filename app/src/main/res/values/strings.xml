@@ -28,4 +28,11 @@
     <string name="search">Search</string>
     <string name="delivery">Delivery</string>
     <string name="todo">TODO</string>
+    <string name="veg_bestseller">VEG - BESTSELLER</string>
+    <string name="paneer_butter_masala">Paneer Butter Masala</string>
+    <string name="_180">₹180</string>
+    <string name="_4_2_1_204_ratings">4.2 · 1,204 ratings</string>
+    <string name="soft_paneer_cubes_in_a_rich_tomato_and_butter_gravy_serves_1">Soft paneer cubes in a rich tomato and butter gravy. Serves 1.</string>
+    <string name="portion_size">Portion size</string>
+    <string name="required">· required</string>
 </resources>

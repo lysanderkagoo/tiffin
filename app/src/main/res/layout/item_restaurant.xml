@@ -12,7 +12,11 @@
         app:cardBackgroundColor="@color/surface"
         app:cardCornerRadius="26dp"
         app:cardElevation="3dp"
-        app:strokeWidth="2dp">
+        app:strokeWidth="2dp"
+        app:strokeColor="@color/outline"
+        android:clickable="true"
+        android:focusable="true"
+        app:rippleColor="@color/outline">
 
         <com.google.android.material.imageview.ShapeableImageView
             android:id="@+id/image"
@@ -30,6 +34,7 @@
             android:paddingStart="18dp"
             android:paddingEnd="12dp"
             android:text="@string/anjappar_biryani_house"
+            android:textColor="@color/black"
             android:textSize="20sp"
             android:textStyle="bold"/>
 
@@ -40,7 +45,7 @@
             android:gravity="center"
             android:background="@drawable/ratingbg"
             android:layout_marginTop="255dp"
-            android:layout_marginStart="350dp">
+            android:layout_marginStart="330dp">
 
             <TextView
                 android:layout_width="wrap_content"
@@ -78,6 +83,7 @@
             android:paddingStart="18dp"
             android:paddingEnd="12dp"
             android:text="@string/biryani_south_indian_chettinad"
+            android:textColor="@color/black"
             android:textSize="20sp"/>
 
         <com.google.android.material.imageview.ShapeableImageView
@@ -95,6 +101,7 @@
             android:layout_marginTop="310dp"
             android:layout_marginStart="45dp"
             android:text="@string/_25_30_min_2_1_km_350_for_two"
+            android:textColor="@color/black"
             android:textSize="14sp"/>
 
         <LinearLayout
