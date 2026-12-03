@@ -76,7 +76,6 @@
         android:scaleX="1.5"
         android:scaleY="1.5"/>
 
-
     <com.google.android.material.search.SearchBar
         android:id="@+id/search_bar"
         android:layout_width="380dp"
@@ -228,101 +227,149 @@
         android:layout_height="wrap_content"
         android:foregroundGravity="bottom"
         app:layout_constraintBottom_toBottomOf="parent">
-        
+
         <com.google.android.material.bottomappbar.BottomAppBar
             android:id="@+id/bottomAppBar"
             android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_gravity="start"
+            android:backgroundTint="@color/surface"
+            app:fabAlignmentMode="center"
+            app:fabAnimationMode="slide"
+            app:fabCradleMargin="6dp"
+            app:fabCradleRoundedCornerRadius="0dp"
+            app:fabCradleVerticalOffset="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal"
+                android:weightSum="4">
+
+                <ImageButton
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="-8dp"
+                    android:layout_weight="1"
+                    android:backgroundTint="@color/surface"
+                    android:contentDescription="@string/s"
+                    android:src="@drawable/rounded_fork_spoon_24"
+                    app:tint="@color/icon_clr" />
+
+                <ImageButton
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="-8dp"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:contentDescription="@string/favorites"
+                    android:src="@drawable/outline_search_24"
+                    app:tint="@color/icon_clr" />
+
+                <ImageButton
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="-8dp"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:contentDescription="@string/h"
+                    android:src="@drawable/outline_receipt_long_24"
+                    app:tint="@color/icon_clr" />
+
+                <ImageButton
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="-8dp"
+                    android:layout_weight="1"
+                    android:background="@android:color/transparent"
+                    android:contentDescription="@string/p"
+                    android:src="@drawable/outline_person_24"
+                    app:tint="@color/icon_clr" />
+
+            </LinearLayout>
+
+
+        </com.google.android.material.bottomappbar.BottomAppBar>
+
+        <TextView
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:gravity="bottom"
-            android:backgroundTint="@color/surface"/>
+            android:text="@string/delivery"
+            android:layout_marginTop="35dp"
+            android:layout_marginStart="40dp"
+            android:textColor="@color/icon_clr"/>
 
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/search"
+            android:layout_marginTop="35dp"
+            android:layout_marginStart="140dp"
+            android:textColor="@color/icon_clr"/>
 
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/orders"
+            android:layout_marginTop="35dp"
+            android:layout_marginStart="235dp"
+            android:textColor="@color/icon_clr"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/profile"
+            android:layout_marginTop="35dp"
+            android:layout_marginStart="332dp"
+            android:textColor="@color/icon_clr"/>
 
     </androidx.coordinatorlayout.widget.CoordinatorLayout>
 
-    <com.google.android.material.imageview.ShapeableImageView
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:src="@drawable/rounded_fork_spoon_24"
-        app:layout_constraintTop_toBottomOf="@id/guideline2"
-        app:layout_constraintStart_toEndOf="@id/guideline"
-        android:layout_marginTop="770dp"
-        android:layout_marginStart="20dp"
-        android:scaleX="1.2"
-        android:scaleY="1.2"/>
+<!--    <com.google.android.material.imageview.ShapeableImageView-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:src="@drawable/rounded_fork_spoon_24"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/guideline2"-->
+<!--        app:layout_constraintStart_toEndOf="@id/guideline"-->
+<!--        android:layout_marginTop="770dp"-->
+<!--        android:layout_marginStart="20dp"-->
+<!--        android:scaleX="1.2"-->
+<!--        android:scaleY="1.2"/>-->
 
-    <com.google.android.material.imageview.ShapeableImageView
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:src="@drawable/outline_search_24"
-        app:layout_constraintTop_toBottomOf="@id/guideline2"
-        app:layout_constraintStart_toEndOf="@id/guideline"
-        android:layout_marginTop="770dp"
-        android:layout_marginStart="120dp"
-        android:scaleX="1.2"
-        android:scaleY="1.2"/>
+<!--    <com.google.android.material.imageview.ShapeableImageView-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:src="@drawable/outline_search_24"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/guideline2"-->
+<!--        app:layout_constraintStart_toEndOf="@id/guideline"-->
+<!--        android:layout_marginTop="770dp"-->
+<!--        android:layout_marginStart="120dp"-->
+<!--        android:scaleX="1.2"-->
+<!--        android:scaleY="1.2"/>-->
 
-    <com.google.android.material.imageview.ShapeableImageView
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:src="@drawable/outline_receipt_long_24"
-        app:layout_constraintTop_toBottomOf="@id/guideline2"
-        app:layout_constraintStart_toEndOf="@id/guideline"
-        android:layout_marginTop="770dp"
-        android:layout_marginStart="220dp"
-        android:scaleX="1.2"
-        android:scaleY="1.2"/>
+<!--    <com.google.android.material.imageview.ShapeableImageView-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:src="@drawable/outline_receipt_long_24"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/guideline2"-->
+<!--        app:layout_constraintStart_toEndOf="@id/guideline"-->
+<!--        android:layout_marginTop="770dp"-->
+<!--        android:layout_marginStart="220dp"-->
+<!--        android:scaleX="1.2"-->
+<!--        android:scaleY="1.2"/>-->
 
-    <com.google.android.material.imageview.ShapeableImageView
-        android:layout_width="0dp"
-        android:layout_height="wrap_content"
-        android:src="@drawable/outline_person_24"
-        app:layout_constraintTop_toBottomOf="@id/guideline2"
-        app:layout_constraintStart_toEndOf="@id/guideline"
-        android:layout_marginTop="770dp"
-        android:layout_marginStart="320dp"
-        android:scaleX="1.2"
-        android:scaleY="1.2"/>
+<!--    <com.google.android.material.imageview.ShapeableImageView-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:src="@drawable/outline_person_24"-->
+<!--        app:layout_constraintTop_toBottomOf="@id/guideline2"-->
+<!--        app:layout_constraintStart_toEndOf="@id/guideline"-->
+<!--        android:layout_marginTop="770dp"-->
+<!--        android:layout_marginStart="320dp"-->
+<!--        android:scaleX="1.2"-->
+<!--        android:scaleY="1.2"/>-->
 
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        app:layout_constraintTop_toBottomOf="@id/guideline2"
-        app:layout_constraintStart_toEndOf="@id/guideline"
-        android:layout_marginTop="795dp"
-        android:layout_marginStart="10dp"
-        android:text="@string/delivery"
-        android:textColor="@color/outline"/>
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        app:layout_constraintTop_toBottomOf="@id/guideline2"
-        app:layout_constraintStart_toEndOf="@id/guideline"
-        android:layout_marginTop="795dp"
-        android:layout_marginStart="110dp"
-        android:text="@string/search"
-        android:textColor="@color/outline"/>
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        app:layout_constraintTop_toBottomOf="@id/guideline2"
-        app:layout_constraintStart_toEndOf="@id/guideline"
-        android:layout_marginTop="795dp"
-        android:layout_marginStart="213dp"
-        android:text="@string/orders"
-        android:textColor="@color/outline"/>
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        app:layout_constraintTop_toBottomOf="@id/guideline2"
-        app:layout_constraintStart_toEndOf="@id/guideline"
-        android:layout_marginTop="795dp"
-        android:layout_marginStart="313dp"
-        android:text="@string/profile"
-        android:textColor="@color/outline"/>
 
 
 

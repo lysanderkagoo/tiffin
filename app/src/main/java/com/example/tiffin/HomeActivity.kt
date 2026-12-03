@@ -2,6 +2,7 @@ package com.example.tiffin
 
 import android.content.Intent
 import android.os.Bundle
+import android.widget.ImageButton
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -24,5 +25,21 @@ class HomeActivity : AppCompatActivity() {
             val intent = Intent(this, DishActivity::class.java)
             startActivity(intent)
         }
+
+        val favoriteButton = findViewById<ImageButton>(R.id.fav)
+
+        var isFavorite = false
+
+        favoriteButton.setOnClickListener {
+
+            if (isFavorite) {
+                favoriteButton.setImageResource(R.drawable.filled_heart)
+                isFavorite = false
+            } else {
+                favoriteButton.setImageResource(R.drawable.outline_favorite_24)
+                isFavorite = true
+            }
+        }
     }
 }
+

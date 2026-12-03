@@ -12,4 +12,8 @@
     <color name="gold">#FFD700</color>
     <color name="gray">#DCDEDEDE</color>
     <color name="orange">#CC6100</color>
+    <color name="icon_clr">#6D4F3B</color>
+    <color name="_8bffdccd">#8BFFDCCD</color>
+    <color name="darker_orange">#894508</color>
+    <color name="red">#DB0101</color>
 </resources>
